@@ -34,7 +34,7 @@ Open `notebooks/AP1000_thermal_hydraulics.ipynb` in Colab and run all cells — 
 
 ### Local
 ```bash
-git clone https://github.com/<your-username>/ap1000-thermal-hydraulics.git
+git clone https://github.com/SirTNT/ap1000-thermal-hydraulics.git
 cd ap1000-thermal-hydraulics
 python -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
